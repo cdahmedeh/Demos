@@ -217,7 +217,7 @@ The report was stored in HedgeDoc after completion of the analysis.
 
 ## Report
 
-This was the final report from the workflow.
+This was the final report from the workflow and LLM output.
 
 ---
 
